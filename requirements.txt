@@ -1,0 +1,11 @@
+torch
+torchaudio
+librosa
+numpy
+scipy
+pydub
+soundfile
+matplotlib
+streamlit
+demucs
+ffmpeg-python
